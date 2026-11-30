@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="PROCESSING_LAB_DEMO_V1" version="1.0"
+ xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+ xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2">
+ <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+ <organizations default="ORG_PROCESSING_LAB">
+  <organization identifier="ORG_PROCESSING_LAB"><title>Processing Lab: Batch review and release</title>
+   <item identifier="ITEM_LAB" identifierref="RES_LAB" isvisible="true"><title>Processing Lab: Batch review and release</title><adlcp:masteryscore>80</adlcp:masteryscore></item>
+  </organization>
+ </organizations>
+ <resources>
+  <resource identifier="RES_LAB" type="webcontent" adlcp:scormtype="sco" href="index.html">
+   <file href="index.html"/><file href="styles.css"/><file href="content.js"/><file href="app.js"/><file href="tracking.js"/>
+   <file href="answer-key.html"/><file href="reviewer.js"/><file href="Testing_Guide.pdf"/>
+  </resource>
+ </resources>
+</manifest>
